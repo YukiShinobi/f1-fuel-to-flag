@@ -40,3 +40,9 @@ missing measurements and non-finite numbers. Input errors go to stderr with exit
 ```
 
 The example uses synthetic data. This independent F1 engineering exercise makes no claim about an actual team or race.
+
+## Reproduce the result
+
+The forecast ends at −0.4 kg without savings, so reaching the target reserve requires 1.2 kg saved, or about 15.79% of flexible burn. That percentage is conditional on the supplied idealised burn and flexibility, not a real driver instruction.
+
+Local verification (28 December 2026): `python -m unittest -v` and the sample CSV command above; **5 tests passed** using Python 3.12. The bundled synthetic CSV also ran successfully.
